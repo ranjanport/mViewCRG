@@ -1,0 +1,59 @@
+mviewCRG Proprietary Source-Available License
+Copyright (c) 2026 Aman Ranjan. All Rights Reserved.
+
+1. Ownership
+   All rights, title, and interest in and to the mviewCRG source code,
+   documentation, diagrams, assets, and compiled binaries (collectively,
+   the "Software") are and shall remain the exclusive property of the
+   copyright holder listed above.
+
+2. Limited Permission (Personal / Non-Commercial Viewing & Evaluation Only)
+   Subject to strict compliance with this License, you may view, compile,
+   and run the Software solely for your own private, internal,
+   non-commercial evaluation, study, or research purposes.
+
+3. Strict Prohibitions
+   Unless you have obtained prior written permission from the copyright
+   holder, you may NOT:
+     (a) Commercial Use: Use the Software, in whole or in part, for any
+         commercial, business, revenue-generating, production, consulting,
+         SaaS, or paid product/service purpose.
+     (b) Redistribution: Copy, redistribute, publish, mirror, upload,
+         sublicense, sell, rent, lease, or otherwise transfer the Software
+         or any compiled binaries or derivative works to any third party,
+         whether in source or binary form, modified or unmodified.
+     (c) Derivative Works / Relicensing: Distribute modified versions of
+         the Software or incorporate the Software into another product,
+         repository, or distribution.
+     (d) Patent Restrictions & No Patent Grant: NO patent license, express
+         or implied, is granted under this License. You may NOT use the
+         Software, its source code, algorithms, workflows, or outputs to
+         file, prosecute, support, assert, enforce, or facilitate any
+         patent application, patent claim, or intellectual property filing,
+         nor to assert any patent infringement claim against the copyright
+         holder.
+     (e) Removal of Notices: Remove, alter, or obscure any copyright,
+         license, notice, or attribution text contained in the Software.
+
+4. Third-Party Dependencies
+   The Software does NOT include ASAM OpenCRG v2.0.1 or Qt 6 source code.
+   Those third-party components must be obtained separately and remain
+   governed by their own respective licenses (see NOTICE).
+
+5. Termination
+   Any violation of this License automatically and immediately terminates
+   your limited permission to use the Software. Upon termination, you must
+   cease all use and destroy all copies of the Software in your possession.
+
+6. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Contact / Commercial Licensing
+   For commercial licensing, redistribution permissions, or enterprise use,
+   contact: <er.amanranjan@gmail.com>

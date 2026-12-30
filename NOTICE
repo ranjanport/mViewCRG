@@ -1,0 +1,33 @@
+NOTICE — mviewCRG
+=================
+
+Copyright (c) 2026 Aman Ranjan. All Rights Reserved.
+
+This software ("mviewCRG") is proprietary and restricted to personal,
+non-commercial viewing and evaluation only. Redistribution, commercial use,
+and patent use/claims are strictly prohibited without prior written
+permission. See LICENSE for the full terms.
+
+Third-Party Components (Not Bundled in Source Repository)
+---------------------------------------------------------
+mviewCRG links against the following external libraries, which users must
+obtain separately under their own licenses:
+
+1. ASAM OpenCRG C-API (v2.0.1)
+   - Website: https://www.asam.net/standards/detail/opencrg/
+   - License: Apache License, Version 2.0
+   - Status:  Not shipped with mviewCRG source; linked at build time via
+              CMake flags (-DOPENCRG_ROOT / -DOPENCRG_BASELIB_DIR /
+              -DOPENCRG_LIBRARY).
+
+2. Qt 6 (Widgets, OpenGLWidgets, Core, Gui, OpenGL)
+   - Website: https://www.qt.io/
+   - License: LGPL v3 / GPL v3 / Qt Commercial License (chosen by user)
+   - Status:  External system dependency; dynamically linked.
+
+3. OpenGL / Mesa (system graphics libraries)
+   - Status:  Provided by the host operating system.
+
+Note: If you distribute prebuilt binaries that bundle third-party libraries
+(such as Qt 6 or glibc), verify compliance with those libraries' respective
+licenses (e.g., LGPL v3 relinking/source notice requirements for Qt 6).

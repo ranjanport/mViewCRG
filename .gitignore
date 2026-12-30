@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+build/
+build-*/
+cmake-build-*/
+
+# Portable bundles & archives
+dist-*/
+*.tar.gz
+*.zip
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.so.*
+
+# IDE / editor files
+.idea/
+.vscode/
+*.user
+*.swp
+*~
